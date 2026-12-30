@@ -53,6 +53,10 @@ SubGlimpse 不访问视频平台，也不把字幕发给服务器。手机播放
 
 `./build.sh test` 会构建应用、校验模型和签名，并测试 OCR 及中英文菜单。测试不需要连接手机。代码结构和手动验证步骤见[贡献指南](CONTRIBUTING.md)。
 
+## 友情链接
+
+欢迎 [LINUX DO](https://linux.do/) 的佬友们一起改进 SubGlimpse。遇到字幕识别不准的情况，可以在 [GitHub Issues](https://github.com/deardeng/SubGlimpse/issues) 留下字幕原文和菜单栏识别结果，方便大家一起排查。
+
 ## 许可
 
 SubGlimpse 使用 [MIT 许可](LICENSE)。随附的 [Tesseract 模型](Resources/tessdata/LICENSE) 使用 Apache-2.0 许可。详见[第三方声明](THIRD_PARTY_NOTICES.md)。

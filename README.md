@@ -53,6 +53,10 @@ SubGlimpse does not contact video services or send subtitles to a server. Playba
 
 Run `./build.sh test` to build, verify the models and signature, and run the OCR and menu tests. No phone is needed for tests. See [Contributing](CONTRIBUTING.md) for the source map and manual checks.
 
+## Community
+
+We welcome feedback and contributions from [LINUX DO](https://linux.do/) and beyond. If SubGlimpse misreads a subtitle, [open an issue](https://github.com/deardeng/SubGlimpse/issues) with the expected text and what appeared in the menu bar.
+
 ## License
 
 [MIT](LICENSE) for SubGlimpse. The bundled [Tesseract models](Resources/tessdata/LICENSE) are Apache-2.0. See [third-party notices](THIRD_PARTY_NOTICES.md).
