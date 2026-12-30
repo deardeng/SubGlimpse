@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="292" viewBox="0 0 940 292" fill="none" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <title>SubGlimpse: a subtitle from iPhone Mirroring in the Mac menu bar</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#1e294e"/><stop offset="1" stop-color="#0b112a"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#6986cb"/><stop offset=".62" stop-color="#ffbc98"/><stop offset="1" stop-color="#eba6a6"/>
+    </linearGradient>
+    <clipPath id="phone"><rect x="37" y="59" width="350" height="172" rx="28"/></clipPath>
+    <clipPath id="mac"><rect x="550" y="59" width="353" height="172" rx="16"/></clipPath>
+  </defs>
+  <rect width="940" height="292" rx="22" fill="url(#bg)"/>
+  <g fill="#a9bfef" font-size="13" font-weight="bold" letter-spacing="2">
+    <text x="38" y="41">iPHONE MIRRORING</text>
+    <text x="551" y="41">MAC MENU BAR</text>
+  </g>
+  <g clip-path="url(#phone)">
+    <rect x="37" y="59" width="350" height="172" fill="url(#sky)"/>
+    <circle cx="259" cy="132" r="31" fill="#fff2c8"/>
+    <path d="M37 138L126 105 168 134 220 119 298 153 387 115V233H37Z" fill="#786da3"/>
+    <path d="M37 105L150 164 195 153 260 161 387 94V233H37Z" fill="#444d86"/>
+    <path d="M37 128Q244 216 387 136V233H37Z" fill="#242f5c"/>
+    <rect x="47" y="119" width="13" height="49" rx="7" fill="#0a0f21"/>
+    <rect x="97" y="171" width="230" height="37" rx="7" stroke="#60ffcf" stroke-width="2" fill="#101933"/>
+    <text x="212" y="195" fill="white" text-anchor="middle" font-size="17" font-weight="bold">Every day is a fresh start.</text>
+    <path d="M173 222H251" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="34" y="56" width="356" height="178" rx="31" stroke="#060918" stroke-width="6"/>
+  <g stroke="#60ffcf" stroke-width="2.5" stroke-linecap="round">
+    <path d="M328 190H418Q429 190 429 179V92Q429 81 440 81H532" stroke-dasharray="4 6"/>
+    <path d="M523 72L532 81 523 90" stroke-linejoin="round"/>
+  </g>
+  <text x="479" y="130" fill="#74ffda" text-anchor="middle" font-size="14">Local</text>
+  <text x="479" y="149" fill="#74ffda" text-anchor="middle" font-size="14" font-weight="bold">OCR</text>
+  <g clip-path="url(#mac)">
+    <rect x="550" y="59" width="353" height="172" fill="#a3b6ee"/>
+    <path d="M550 153Q658 93 784 204T938 86V250H550Z" fill="#7788cf"/>
+    <rect x="550" y="59" width="353" height="43" fill="#eaf1ff"/>
+    <rect x="560" y="65" width="220" height="31" rx="8" fill="#aff3df"/>
+    <text x="670" y="86" fill="#142544" font-size="17" text-anchor="middle">Every day is a fresh start.</text>
+    <path d="M794 77Q804 68 814 77M798 81Q804 76 810 81M802 85Q804 83 806 85" stroke="#142544" stroke-linecap="round" stroke-width="2.5"/>
+    <text x="885" y="86" fill="#142544" font-size="16" text-anchor="end">9:41</text>
+    <rect x="571" y="120" width="310" height="138" rx="11" fill="#f8faff"/>
+    <circle cx="587" cy="136" r="4" fill="#f67b7b"/><circle cx="600" cy="136" r="4" fill="#efbb64"/><circle cx="613" cy="136" r="4" fill="#55c393"/>
+    <path stroke="#d7dff5" stroke-width="7" stroke-linecap="round" d="M597 163H727 M597 181H832 M597 199H803 M597 217H736"/>
+  </g>
+  <g font-size="15" fill="#e4eaff" text-anchor="middle">
+    <text x="212" y="264">Select the subtitle area.</text>
+    <text x="726" y="264">Glance up when you miss a word.</text>
+  </g>
+</svg>

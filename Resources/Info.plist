@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>SubGlimpse</string>
+	<key>CFBundleExecutable</key>
+	<string>SubGlimpse</string>
+	<key>CFBundleIconFile</key>
+	<string>SubGlimpse.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.subglimpse.app</string>
+	<key>CFBundleName</key>
+	<string>SubGlimpse</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4.0</string>
+	<key>CFBundleVersion</key>
+	<string>7</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.2</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>SubGlimpse captures only the selected iPhone Mirroring window and reads the subtitle area on this Mac.</string>
+</dict>
+</plist>

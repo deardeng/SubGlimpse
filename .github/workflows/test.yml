@@ -1,0 +1,17 @@
+name: macOS tests
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Tesseract
+        run: brew install tesseract
+      - name: Build and test
+        run: ./build.sh test
