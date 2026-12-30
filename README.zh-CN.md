@@ -3,7 +3,9 @@
 <p align="center"><strong>手机听播客，Mac 菜单栏看字幕。</strong></p>
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
 
-![示意图：框选 iPhone 镜像里的字幕，同一句话就会出现在 Mac 菜单栏](Docs/Preview.svg)
+![iPhone 镜像中播放英语播客，Mac 菜单栏滚动显示对应字幕](Docs/SubGlimpse.gif)
+
+*播客片段来自《Daily Cup English》。菜单栏滚动效果由实录中识别清晰的字幕帧合成。 · [查看静态示意图](Docs/Preview.svg)*
 
 听英语播客时，没听清就抬眼看一句，不用来回切窗口。SubGlimpse 直接识别「iPhone 镜像」里看得见的字幕，压在画面里的硬字幕也能读。不接管播放，不下载字幕，也不做语音转写。
 

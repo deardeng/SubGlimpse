@@ -3,7 +3,9 @@
 <p align="center"><strong>Listen on your iPhone. Read subtitles in your Mac menu bar.</strong></p>
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a></p>
 
-![Illustration: select a line in iPhone Mirroring and see the same words in the Mac menu bar](Docs/Preview.svg)
+![Podcast subtitles from iPhone Mirroring scroll across the Mac menu bar](Docs/SubGlimpse.gif)
+
+*Clip from Daily Cup English. Menu bar scrolling recreated from selected OCR frames. · [Static preview](Docs/Preview.svg)*
 
 Missed a word in a podcast? Glance up instead of switching apps. SubGlimpse reads the subtitles already visible in **iPhone Mirroring**. It works with burned-in captions, too. It doesn't play the video, fetch a transcript, or transcribe audio.
 
