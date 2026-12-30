@@ -90,6 +90,10 @@ final class SelectionPanel: NSObject, NSWindowDelegate {
             label.stringValue = localized("selection.restored")
         }
         window.center()
+        bringForward()
+    }
+
+    func bringForward() {
         NSApp.activate(ignoringOtherApps: true)
         window.makeKeyAndOrderFront(nil)
     }

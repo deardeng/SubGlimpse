@@ -46,6 +46,7 @@ final class Bar: NSObject, NSMenuDelegate {
         heading = "SubGlimpse" + (version.map { " v\($0)" } ?? "") + "   ·   " + localized("mirror.name")
         self.onAction = onAction
         super.init()
+        item.autosaveName = "SubGlimpseCaptions"
         item.button?.font = font
         let menu = NSMenu()
         menu.delegate = self
@@ -59,9 +60,20 @@ final class Bar: NSObject, NSMenuDelegate {
     private var translated: String?
     func preferredOCRLine(_ line: String) -> String { recent.preferred(line) }
     private var strip: CaptionStrip?
+    private let widths = [(64, "menu.mini"), (138, "menu.compact"),
+                          (222, "menu.standard"), (320, "menu.wide")]
+
     private var width: CGFloat {
         let n = settings.integer(forKey: "captionWidth")
-        return [138,222,320].contains(n) ? CGFloat(n) : 222
+        return widths.contains { $0.0 == n } ? CGFloat(n) : 222
+    }
+
+    // An oversized status item can be hidden by macOS. Reopening the app
+    // exposes its controls without relying on the item or stopping OCR.
+    func showControls() {
+        guard let menu = item.menu else { return }
+        NSApp.activate(ignoringOtherApps: true)
+        menu.popUp(positioning: nil, at: NSEvent.mouseLocation, in: nil)
     }
 
     func resetSession() {
@@ -96,13 +108,14 @@ final class Bar: NSObject, NSMenuDelegate {
         let full = [state.line, translated].compactMap { $0 }.joined(separator: "\n")
         button.toolTip = line.isEmpty ? state.status : full
         button.setAccessibilityLabel(line.isEmpty ? state.status : full)
-        let available = width - 20
+        let padding: CGFloat = width == 64 ? 5 : 10
+        let available = width - 2 * padding
         let length = ceil((line as NSString).size(withAttributes: [.font: font]).width) + 4
         if !line.isEmpty, !settings.bool(forKey: "paged"),
            !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion,
            let plan = ScrollPlan(textWidth: length, available: available) {
             button.title = ""
-            let view = CaptionStrip(frame: CGRect(x: 10, y: 0, width: available, height: button.bounds.height))
+            let view = CaptionStrip(frame: CGRect(x: padding, y: 0, width: available, height: button.bounds.height))
             view.autoresizingMask = [.height]
             button.addSubview(view)
             view.show(line, plan: plan)
@@ -121,7 +134,8 @@ final class Bar: NSObject, NSMenuDelegate {
     }
     private func drawPage() {
         guard let state = caption else { return }
-        item.button?.title = chunks.isEmpty ? state.status : chunks[page % chunks.count]
+        let status = width == 64 ? localized("status.mini") : state.status
+        item.button?.title = chunks.isEmpty ? status : chunks[page % chunks.count]
     }
 
     @discardableResult
@@ -184,8 +198,8 @@ final class Bar: NSObject, NSMenuDelegate {
         row(menu, localized("menu.stop"), "stop")
         let options = NSMenu()
         row(menu, localized("menu.display")).submenu = options
-        for (size, title) in [(138, localized("menu.compact")), (222, localized("menu.standard")), (320, localized("menu.wide"))] {
-            row(options, title, "width\(size)").state = Int(width) == size ? .on : .off
+        for (size, title) in widths {
+            row(options, localized(title), "width\(size)").state = Int(width) == size ? .on : .off
         }
         options.addItem(.separator())
         let reduced = NSWorkspace.shared.accessibilityDisplayShouldReduceMotion
@@ -202,10 +216,12 @@ final class Bar: NSObject, NSMenuDelegate {
             return
         }
         guard let action = row.representedObject as? String else { return }
-        switch action {
-        case "width138", "width222", "width320":
-            settings.set(Int(action.dropFirst(5)), forKey: "captionWidth")
+        if let (size, _) = widths.first(where: { action == "width\($0.0)" }) {
+            settings.set(size, forKey: "captionWidth")
             if let state = caption { render(state) }
+            return
+        }
+        switch action {
         case "scroll":
             settings.set(!settings.bool(forKey: "paged"), forKey: "paged")
             if let state = caption { render(state) }

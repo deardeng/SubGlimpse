@@ -1,4 +1,5 @@
 "mirror.name" = "iPhone 镜像";
+"status.mini" = "字幕";
 "status.stopped" = "已停止识别";
 "status.quit" = "已退出";
 "status.choose" = "请选择 iPhone 镜像";
@@ -38,6 +39,7 @@
 "menu.select" = "选择镜像窗口并重新框选…";
 "menu.stop" = "停止识别";
 "menu.display" = "字幕显示";
+"menu.mini" = "迷你";
 "menu.compact" = "紧凑";
 "menu.standard" = "标准";
 "menu.wide" = "加宽";

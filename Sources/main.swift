@@ -37,7 +37,11 @@ final class MirrorApp: NSObject, NSApplicationDelegate, SCContentSharingPickerOb
     }
 
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
-        if active == nil { choose() }
+        if let panel {
+            panel.bringForward()
+        } else if !choosing {
+            bar.showControls()
+        }
         return true
     }
 

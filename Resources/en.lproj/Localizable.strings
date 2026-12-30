@@ -1,4 +1,5 @@
 "mirror.name" = "iPhone Mirroring";
+"status.mini" = "CC";
 "status.stopped" = "Stopped";
 "status.quit" = "Quit";
 "status.choose" = "Choose iPhone Mirroring";
@@ -38,6 +39,7 @@
 "menu.select" = "Reselect Window and Area…";
 "menu.stop" = "Stop Recognition";
 "menu.display" = "Subtitle Display";
+"menu.mini" = "Mini";
 "menu.compact" = "Compact";
 "menu.standard" = "Standard";
 "menu.wide" = "Wide";

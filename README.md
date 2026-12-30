@@ -8,7 +8,7 @@
 Missed a word in a podcast? Glance up instead of switching apps. SubGlimpse reads the subtitles already visible in **iPhone Mirroring**. It works with burned-in captions, too. It doesn't play the video, fetch a transcript, or transcribe audio.
 
 - **Local OCR** for English and Simplified Chinese. No API key, browser extension or account for SubGlimpse.
-- **One line in the menu bar.** Scroll long sentences or page through them. Choose from three widths.
+- **One line in the menu bar.** Scroll long sentences or page through them. Choose from four widths.
 - **Review the last 12 lines.** Click a line to copy it, or copy the session history in playback order.
 - **Optional offline translation** between English and Simplified Chinese using installed Apple language packs.
 
@@ -45,7 +45,7 @@ SubGlimpse does not contact video services or send subtitles to a server. Playba
 
 - **No text?** Check the crop in the menu. Enlarge the video or remove busy backgrounds and overlays. Small or stylized text can be misread.
 - **No picture?** Check the mirroring connection and keep the video visible. Audio-only playback and capture-restricted video are not supported.
-- **No menu item?** Free some space in the menu bar, then choose **Subtitle Display → Compact**.
+- **No menu item?** Reopen the running app to access the menu at the pointer. Choose **Subtitle Display → Mini**. In Mini mode, click **CC** to see the full status when no subtitles are visible.
 
 ## Development
 

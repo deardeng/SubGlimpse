@@ -69,6 +69,18 @@ enum DisplayTests {
         show("")
         bar.menuNeedsUpdate(menu)
         precondition(!menu.items.contains { $0.title.hasPrefix(localized("history.title")) })
-        print("Marquee, menu, recent captions, translation display & session clearing: OK")
+        let options = menu.items.first { $0.title == localized("menu.display") }!.submenu!
+        let mini = options.items.first { $0.title == localized("menu.mini") }!
+        let saved = settings.object(forKey: "captionWidth")
+        defer { settings.set(saved, forKey: "captionWidth") }
+        options.performActionForItem(at: options.index(of: mini))
+        precondition(settings.integer(forKey: "captionWidth") == 64)
+        precondition(bar.button?.title == (chinese ? "字幕" : "CC"))
+        precondition(bar.button?.toolTip == "Test")
+        show("Hello")
+        precondition(bar.button?.title == "Hello")
+        show(text)
+        precondition(bar.button?.toolTip == text)
+        print("Mini width, marquee, menu, recent captions, translation display & session clearing: OK")
     }
 }
